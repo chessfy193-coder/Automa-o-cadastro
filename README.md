@@ -57,8 +57,8 @@ PLANILHA_PADRAO = r"C:\Users\felipe.vitoria.VONIXX\Desktop\codax\Lista colaborad
 URL = "https://tractworld.com.br/mge/"
 IFRAME = 'iframe[title="Responsáveis por Imobilizado"]'
 
-USUARIO = os.environ.get("MGE_USER", "felipe.vi")
-SENHA = os.environ.get("MGE_PASS", "160425")
+USUARIO = os.environ.get("MGE_USER", "")
+SENHA = os.environ.get("MGE_PASS", "")
 
 LINHA_INICIAL = 2        # continue daqui se precisar retomar
 LINHA_FINAL = None
